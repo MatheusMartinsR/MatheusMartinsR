@@ -13,7 +13,7 @@
 
 ### 👨🏻‍💻 About me:
 
-I'm 22 years old, from São Paulo and currently i'am working as a Software Engineer at Avanade. 
+I'm 23 years old, from São Paulo and currently i'am working as a Software Engineer at Avanade. 
 
 -🌱 I’m currently studying and improving my skills in Java.
 
@@ -40,16 +40,6 @@ These are some of the technologies and tools I use:
 - Database
 
 [![Minhas Habilidades](https://skillicons.dev/icons?i=mongodb,redis,postgres)](https://skillicons.dev)
-
-
-### 📈 My Statistics
-
-| My Statistics                                                                                                                                                            | Top Languages                                                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Umutambyi Gad's github stats](https://github-readme-stats.vercel.app/api?username=MatheusMartinsR&show_icons=true&hide_border=true&count_private=true&theme=jolly) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusMartinsR&langs_count=10&count_private=true&hide_border=true&theme=jolly&layout=compact) |
-
-
-
 
 
 💬 Want to get in touch?
